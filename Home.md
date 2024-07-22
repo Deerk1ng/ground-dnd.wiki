@@ -3,8 +3,10 @@
 Github Repo: https://github.com/Deerk1ng/API-project
 Live link: https://hayden-auth-me.onrender.com/
 
-## This is a project meant to emulate the Airbnb website functionality, specifically a Spots feature and a Review feature using the following technologies and languages:
+## About This Project
+This is a project meant to emulate the Airbnb website functionality, specifically a Spots feature and a Review feature using the following technologies and languages:
 
+### Features and Implementations
 * Javascript/HTML/CSS
 * Redux and React 
 ** Context, Store, and Router techniques
