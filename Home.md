@@ -1,32 +1,17 @@
-# Welcome to the Airbnb Project
+**CREATE THESE PAGES**
 
-Github Repo: https://github.com/Deerk1ng/API-project
-Live link: https://hayden-auth-me.onrender.com/
+## Live Link
 
-## About This Project
-This is a project meant to emulate the Airbnb website functionality, specifically a Spots feature and a Review feature using the following technologies and languages:
+[Hayden's Airbnb Website](https://hayden-auth-me.onrender.com/)
 
-### Features and Implementations
-* Javascript/HTML/CSS
-* Redux and React 
-** Context, Store, and Router techniques
-* SQLITE3 and Sequelize
-* PostgreSQL and Render.com
-* express
-[[[plugins and apis here]]]
+## README.md
 
-The following pages will go into details of the specific components of the project
+[[README.md]]
 
-* Feature List
-* React Components
-* Database Schema
-* API Routes
-* Redux Store Tree
+## Feature List
 
-*IMAGES OF THE PROJECT COMPLETED*
+## Database Schema
 
-## Installation instructions:
+## API Routes
 
-### To Dos and Future Features:
-
-### Technical Implementation details
+## Redux Store Tree
