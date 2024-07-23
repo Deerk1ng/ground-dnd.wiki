@@ -4,20 +4,21 @@
 
 [Hayden's Airbnb Website](https://hayden-auth-me.onrender.com/)
 
-## README.md
+## README.md INCOMPLETE
 
 [[README.md]]
 
-## Feature List
+## Feature List INCOMPLETE
 [[Feature-List]]
 
 ## Database Schema
 [[Schema]]
 
-## Frontend Routes
+## Frontend Routes INCOMPLETE
 [[Frontend-Routes]]
 
 ## API Routes
 [[API-routes]]
 
-## Redux Store Tree
+## Redux Store Tree INCOMPLETE
+[[Redux-Store]]
