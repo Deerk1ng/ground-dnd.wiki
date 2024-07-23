@@ -9,9 +9,15 @@
 [[README.md]]
 
 ## Feature List
+[[Feature-List]]
 
 ## Database Schema
+[[Schema]]
+
+## Frontend Routes
+[[Frontend-Routes]]
 
 ## API Routes
+[[API-routes]]
 
 ## Redux Store Tree
