@@ -1,0 +1,1 @@
+![Schema of the Airbnb project](https://github.com/Deerk1ng/API-project/blob/main/images/example.png)
