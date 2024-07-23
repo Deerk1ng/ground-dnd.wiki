@@ -22,3 +22,6 @@
 
 ## Redux Store Tree INCOMPLETE
 [[Redux-Store]]
+
+## Wireframes INCOMPLETE
+[[wireframes]]
