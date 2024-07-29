@@ -43,11 +43,19 @@ The website starts on a home page where users will see all spots currently avail
 ### Log In User
 Once a user is logged in they can click the Create a Spot link to be directed to a form where they can upload their own Spot. 
 ### Create a Spot
-Users can see all the spots they own as well as update the details as they see fit.
-### Manage Spots
-### Update a Spot
+![image](https://github.com/user-attachments/assets/b1b72a76-0c79-4af7-9693-a14a25b210f4)
 
-Users can also place a review for a spot they do not own as well as delete it if they see fit. 
+Users can see all the spots they own as well as update the details as they see fit or delete the spot if they wish
+### Manage Spots
+![image](https://github.com/user-attachments/assets/ddb9abab-c519-4df1-a8d0-d95a195a7657)
+
+### Update a Spot
+![image](https://github.com/user-attachments/assets/02b9b9c5-7ddb-4d07-a2db-cf92ab6c4728)
+
+### Delete a Spot
+![image](https://github.com/user-attachments/assets/6b9dee6e-e391-457c-9ec9-d1ea2730a808)
+
+Users can also place a review for a spot they do not own as well as delete the review if they see fit. 
 ### Create a Review
 ### Delete a Review
 
