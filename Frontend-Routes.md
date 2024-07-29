@@ -1,4 +1,4 @@
-# Frontend Routes
+# Frontend Routes  ADD PICS HERE?
 
 * `/` Main Page showing all spots
 * `/spots/:spotId` Individual Spot
