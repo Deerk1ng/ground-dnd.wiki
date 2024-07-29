@@ -13,7 +13,6 @@ Users can:
 - Create a review for a Spot that doesn't belong to them
 - Delete a review they've created
 
-# Bonus Features
-## Bookings
-## Spots search 
-## etc...
+## Future Features
+### Bookings
+### Spots search 
