@@ -6,13 +6,14 @@ Live link: https://hayden-auth-me.onrender.com/
 ## About This Project
 This is a project emulating the Airbnb website functionality using:
 
-#### Frontend
 * Javascript/HTML/CSS
-* Redux and React 
-
-#### Backend
+* JSON api
+* Redux
+* React 
 * Express
-* SQLITE3, Sequelize, PostgreSQL
+* SQLITE3
+* Sequelize
+* PostgreSQL
 
 ## Setup
 Clone the starter repo through one of the links accessible through the `<> Code` dropdown button and then go through the following steps to setup
@@ -33,8 +34,25 @@ Clone the starter repo through one of the links accessible through the `<> Code`
 3. Run `npm run dev` to start the frontend server
 3. Open `http://localhost:5173/` to see the frontend
 
-*IMAGES OF THE PROJECT COMPLETED*
+#Screenshots
+The website starts on a home page where users will see all spots currently available. A user can click on any spot to see its details as well as use the menu button to log in or create an account. 
+### Home Page/ All Spots
+### Sign Up User
+### Log In User
+Once a user is logged in they can click the Create a Spot link to be directed to a form where they can upload their own Spot. 
+### Create a Spot
+Users can see all the spots they own as well as update the details as they see fit.
+### Manage Spots
+### Update a Spot
+
+Users can also place a review for a spot they do not own as well as delete it if they see fit. 
+### Create a Review
+### Delete a Review
 
 ### To Dos and Future Features:
+* Users will be able to Reserve a spot for certain dates
+* Users will be able to Search spots for certain features
+* Users will be able to Favorite a Spot to find later
 
 ### Technical Implementation details
+The front end code for this project was an interesting cycle of creating Pages, Actions, Thunks, Reducers, and then Styling the pages. I would spend a lot of time planning how to structure the HTML to make it easier to style as well as making sure my actions and reducers were dry. I ended up adapting many of my thunks to using the same add a spot reducer feature and opted to keep certain information (individual spots and photos) out of the redux store.
