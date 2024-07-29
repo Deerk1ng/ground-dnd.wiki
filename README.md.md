@@ -38,6 +38,7 @@ Clone the starter repo through one of the links accessible through the `<> Code`
 
 The website starts on a home page where users will see all spots currently available. A user can click on any spot to see its details as well as use the menu button to log in or create an account. 
 ### Home Page/ All Spots
+![image](https://github.com/user-attachments/assets/4b09333d-6e30-4e0a-9e70-0b7c066b507a)
 ### Sign Up User
 ### Log In User
 Once a user is logged in they can click the Create a Spot link to be directed to a form where they can upload their own Spot. 
