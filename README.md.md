@@ -34,7 +34,8 @@ Clone the starter repo through one of the links accessible through the `<> Code`
 3. Run `npm run dev` to start the frontend server
 3. Open `http://localhost:5173/` to see the frontend
 
-#Screenshots
+#Features
+
 The website starts on a home page where users will see all spots currently available. A user can click on any spot to see its details as well as use the menu button to log in or create an account. 
 ### Home Page/ All Spots
 ### Sign Up User
