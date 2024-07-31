@@ -10,12 +10,11 @@ This is a project emulating the Airbnb website functionality of displaying, crea
 * Frontend Routes: [[Frontend-Routes]]
 * API Routes [[API-routes]]
 * Redux Store Tree INCOMPLETE [[Redux-Store]]
-[Hayden's Airbnb Website](https://hayden-auth-me.onrender.com/)
 
 # Technologies Used
 This project makes use of: 
 * Javascript/HTML/CSS
-* JSON api
+* JSON API
 * Redux
 * React 
 * Express
