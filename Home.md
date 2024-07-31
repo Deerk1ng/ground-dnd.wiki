@@ -1,4 +1,4 @@
-# GrounDND
+# GrounDND README.md
 
 This is a project emulating the Airbnb website functionality of displaying, creating, updating and deleting Spots as well as being able to view, write, and delete reviews for each spot.
 
